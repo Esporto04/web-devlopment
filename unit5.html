@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Unit 5 - CSS</title>
+
+<style>
+    body {
+        font-family: Arial;
+        margin: 0;
+        background: linear-gradient(to right, #f6d365, #fda085);
+    }
+
+    /* PAGE HEADER */
+
+    .header {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+
+    /* CONTENT AREA */
+
+    .container {
+        width: 80%;
+        margin: auto;
+        padding: 40px;
+    }
+
+    /* TAG BOX */
+
+    .tag-box {
+        background: white;
+        padding: 25px;
+        margin: 25px 0;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* TITLE */
+
+    .tag-box h2 {
+        color: #ff4e50;
+    }
+
+    /* CODE STYLE */
+
+    pre {
+        background: #f4f4f4;
+        padding: 10px;
+        border-radius: 5px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="units.html">Units</a>
+</nav>
+
+<h1>Unit 5 - CSS</h1>
+
+<!-- TAG LIST -->
+<div class="section">
+<h2>Topics</h2>
+<ul>
+<li><a href="#css">What is CSS</a></li>
+<li><a href="#bg">Background Color</a></li>
+<li><a href="#border">Border</a></li>
+<li><a href="#margin">Margin</a></li>
+<li><a href="#padding">Padding</a></li>
+<li><a href="#box">Box Model</a></li>
+</ul>
+</div>
+
+<!-- CSS INTRO -->
+<div class="section" id="css">
+<h2>CSS</h2>
+<p><b>Explanation:</b> CSS is used to style HTML elements.</p>
+<p>It changes color, size, spacing and layout.</p>
+</div>
+
+<!-- BACKGROUND -->
+<div class="section" id="bg">
+<h2>Background Color</h2>
+
+<p><b>Example:</b></p>
+
+<pre>
+p {
+background-color: yellow;
+}
+</pre>
+
+<p style="background-color: yellow;">This is background color</p>
+</div>
+
+<!-- BORDER -->
+<div class="section" id="border">
+<h2>Border</h2>
+
+<pre>
+p {
+border: 2px solid black;
+}
+</pre>
+
+<p style="border:2px solid black;">Border Example</p>
+</div>
+
+<!-- MARGIN -->
+<div class="section" id="margin">
+<h2>Margin</h2>
+
+<p>Margin creates space outside element.</p>
+
+<div style="margin:50px; border:1px solid black;">
+This box has margin
+</div>
+
+</div>
+
+<!-- PADDING -->
+<div class="section" id="padding">
+<h2>Padding</h2>
+
+<p>Padding creates space inside element.</p>
+
+<div style="padding:30px; border:1px solid black;">
+This box has padding
+</div>
+
+</div>
+
+<!-- BOX MODEL -->
+<div class="section" id="box">
+<h2>Box Model</h2>
+
+<p>Every element is a box with margin, border and padding.</p>
+
+<div class="box">
+This is box model example
+</div>
+
+</div>
+
+</body>
+</html>
